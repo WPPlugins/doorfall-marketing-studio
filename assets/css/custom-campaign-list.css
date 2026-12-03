@@ -1,0 +1,124 @@
+/* DFMS_CAMPAIGN_LIST_V1 */
+
+.dfms-campaign-list {
+    max-width: 1800px;
+    margin: 20px 20px 30px 0;
+}
+
+.dfms-campaign-list .dfms-studio-hero {
+    background: linear-gradient(120deg, #24235a, #5148dc);
+    color: #fff;
+    border-radius: 18px;
+    padding: 36px;
+    margin-bottom: 20px;
+}
+
+.dfms-campaign-list .dfms-studio-hero h1 {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 750;
+    margin: 0 0 12px;
+}
+
+.dfms-list-eyebrow {
+    font-size: 12px;
+    letter-spacing: .06em;
+    opacity: .8;
+}
+
+.dfms-list-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.dfms-list-statistics {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.dfms-list-statistics span {
+    background: #fff;
+    padding: 12px 18px;
+    border: 1px solid #e1e6ef;
+    border-radius: 10px;
+}
+
+.dfms-list-card {
+    background: #fff;
+    border: 1px solid #e1e6ef;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.dfms-list-card-header {
+    padding: 20px;
+    border-bottom: 1px solid #e1e6ef;
+}
+
+.dfms-list-card-header form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.dfms-list-table-wrap {
+    overflow-x: auto;
+}
+
+.dfms-list-table {
+    border: 0;
+    box-shadow: none;
+}
+
+.dfms-list-table th,
+.dfms-list-table td {
+    padding: 16px 18px;
+    vertical-align: middle;
+}
+
+.dfms-list-status {
+    background: #eef1f7;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.dfms-list-ready {
+    color: #16803c;
+    font-weight: 600;
+}
+
+.dfms-list-warning {
+    color: #996300;
+    font-weight: 600;
+}
+
+.dfms-list-pagination {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dfms-list-pagination .page-numbers {
+    padding: 7px 12px;
+    border: 1px solid #e1e6ef;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+@media (max-width: 782px) {
+    .dfms-campaign-list .dfms-studio-hero {
+        padding: 24px;
+    }
+
+    .dfms-list-table {
+        min-width: 760px;
+    }
+}

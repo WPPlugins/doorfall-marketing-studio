@@ -1,0 +1,369 @@
+/*
+ * DoorFall Marketing Studio
+ * Unified Admin Dashboard
+ * Administration dashboard
+ */
+
+.dfms-dashboard {
+    --dfms-primary: #635bff;
+    --dfms-primary-dark: #5148e5;
+    --dfms-text: #19243a;
+    --dfms-muted: #68758a;
+    --dfms-border: #e5eaf2;
+    --dfms-surface: #ffffff;
+    --dfms-background: #f5f7fb;
+
+    color: var(--dfms-text);
+    max-width: 1500px;
+    margin: 24px 24px 40px 4px;
+    font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+}
+
+.dfms-dashboard * {
+    box-sizing: border-box;
+}
+
+.dfms-dashboard .dfms-panel {
+    background: var(--dfms-surface);
+    border: 1px solid var(--dfms-border);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.dfms-dashboard .dfms-hero {
+    background: linear-gradient(
+        120deg,
+        #24235a 0%,
+        #5148dc 100%
+    );
+    color: #ffffff;
+    border-radius: 18px;
+    padding: 36px;
+}
+
+.dfms-dashboard .dfms-hero h1 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 750;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.dfms-dashboard .dfms-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.dfms-dashboard .dfms-stat-value {
+    display: block;
+    font-size: 30px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.dfms-dashboard .dfms-stat-label {
+    color: var(--dfms-muted);
+    margin-top: 8px;
+}
+
+.dfms-dashboard .dfms-tools {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.dfms-dashboard .dfms-tool-card {
+    background: #ffffff;
+    border: 1px solid var(--dfms-border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.dfms-dashboard .dfms-tool-card:hover {
+    border-color: #b9b3ff;
+    box-shadow: 0 8px 28px rgba(30, 35, 80, .07);
+}
+
+.dfms-dashboard .dfms-pro-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #eeeaff;
+    color: #5b4bd5;
+    font-size: 11px;
+    font-weight: 750;
+    padding: 5px 9px;
+    border-radius: 6px;
+}
+
+@media (max-width: 1100px) {
+    .dfms-dashboard .dfms-tools {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 782px) {
+    .dfms-dashboard {
+        margin: 16px 12px;
+    }
+
+    .dfms-dashboard .dfms-stats,
+    .dfms-dashboard .dfms-tools {
+        grid-template-columns: 1fr;
+    }
+
+    .dfms-dashboard .dfms-hero {
+        padding: 24px;
+    }
+}
+
+/* Module status indicators */
+
+.dfms-module-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.dfms-status {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 7px;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.dfms-status-enabled {
+    background: #e4f7ec;
+    color: #137547;
+}
+
+.dfms-status-disabled {
+    background: #fdeaea;
+    color: #bc3434;
+}
+
+
+
+/* DoorFall Modules Page */
+
+.dfms-modules-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+
+.dfms-modules-grid .dfms-module-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 250px;
+}
+
+.dfms-module-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.dfms-module-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dfms-tier-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 11px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.dfms-tier-badge-free {
+    background: #e8f7ef;
+    color: #148257;
+}
+
+.dfms-module-description {
+    color: #68758a;
+    line-height: 1.7;
+    margin: 16px 0 20px;
+    min-height: 52px;
+}
+
+.dfms-module-footer {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid #edf1f6;
+}
+
+.dfms-module-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.dfms-module-toggle input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+.dfms-module-toggle-text {
+    color: #19243a;
+}
+
+.dfms-module-helper {
+    margin-top: 12px;
+    color: #8b95a7;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 782px) {
+    .dfms-modules-toolbar {
+        align-items: stretch;
+    }
+}
+
+/* End DoorFall Modules Page */
+
+
+/* Dashboard module switches */
+
+.dfms-dashboard .dfms-module-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dfms-dashboard .dfms-switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 26px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.dfms-dashboard .dfms-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    position: absolute;
+}
+
+.dfms-dashboard .dfms-switch-slider {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+    background: #cbd5e1;
+    border-radius: 26px;
+    transition: background .2s;
+}
+
+.dfms-dashboard .dfms-switch-slider::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 3px;
+    top: 3px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0,0,0,.15);
+    transition: transform .2s;
+}
+
+.dfms-dashboard .dfms-switch input:checked + .dfms-switch-slider {
+    background: #635bff;
+}
+
+.dfms-dashboard .dfms-switch input:checked + .dfms-switch-slider::before {
+    transform: translateX(20px);
+}
+
+.dfms-dashboard .dfms-switch input:focus-visible + .dfms-switch-slider {
+    outline: 3px solid #b9b3ff;
+    outline-offset: 3px;
+}
+
+.dfms-dashboard .dfms-switch input:disabled + .dfms-switch-slider {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.dfms-dashboard .dfms-toggle-feedback {
+    min-height: 18px;
+    margin-top: 8px;
+    color: #68758a;
+    font-size: 11px;
+}
+
+/* Campaign dashboard actions */
+
+.dfms-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.dfms-dashboard .dfms-primary-button,
+.dfms-dashboard .dfms-secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none;
+    transition: transform .2s, background .2s;
+}
+
+.dfms-dashboard .dfms-primary-button {
+    background: #ffffff;
+    color: #39308f;
+}
+
+.dfms-dashboard .dfms-primary-button:hover {
+    background: #f0edff;
+    color: #39308f;
+    transform: translateY(-1px);
+}
+
+.dfms-dashboard .dfms-secondary-button {
+    background: rgba(255,255,255,.13);
+    border: 1px solid rgba(255,255,255,.3);
+    color: #ffffff;
+}
+
+.dfms-dashboard .dfms-secondary-button:hover {
+    background: rgba(255,255,255,.22);
+    color: #ffffff;
+}
+
+.dfms-dashboard .dfms-primary-button .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}

@@ -1,0 +1,490 @@
+/*
+ * DoorFall Marketing Studio
+ * Public-facing campaign styles
+ * Version 0.1.0
+ */
+
+/* Announcement Bar */
+
+.dfms-announcement-bar {
+    --dfms-accent: #635bff;
+
+    position: relative;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 15px 24px;
+
+    background: var(--dfms-accent);
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+
+    z-index: 10;
+}
+
+.dfms-announcement-bar *,
+.dfms-announcement-bar *::before,
+.dfms-announcement-bar *::after {
+    box-sizing: border-box;
+}
+
+.dfms-announcement-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dfms-announcement-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+
+    min-width: 0;
+    color: inherit;
+}
+
+.dfms-announcement-title {
+    display: inline;
+    margin: 0;
+
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.dfms-announcement-description {
+    display: inline;
+    margin: 0;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.dfms-announcement-button,
+.dfms-announcement-button:visited {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    min-height: 36px;
+    padding: 8px 18px;
+
+    background: #ffffff;
+    color: #302a82;
+
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        background-color .15s ease,
+        transform .15s ease;
+}
+
+.dfms-announcement-button:hover,
+.dfms-announcement-button:focus {
+    background: #f0efff;
+    color: #302a82;
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+.dfms-announcement-button:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+/* Responsive Announcement Bar */
+
+@media (max-width: 767px) {
+
+    .dfms-announcement-bar {
+        padding: 14px 16px;
+    }
+
+    .dfms-announcement-inner {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .dfms-announcement-content {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+    }
+
+    .dfms-announcement-title {
+        font-size: 14px;
+    }
+
+    .dfms-announcement-description {
+        font-size: 12px;
+    }
+
+    .dfms-announcement-button {
+        min-height: 34px;
+        padding: 8px 18px;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .dfms-announcement-button {
+        transition: none;
+    }
+
+    .dfms-announcement-button:hover {
+        transform: none;
+    }
+}
+
+/* DFMS_BAR_POSITION_V1 */
+
+.dfms-announcement-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 99999;
+}
+
+.dfms-announcement-bar {
+    padding-right: 50px;
+}
+
+.dfms-announcement-close {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #fff;
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.dfms-announcement-close:hover,
+.dfms-announcement-close:focus {
+    background: rgba(255,255,255,.18);
+    color: #fff;
+}
+
+.dfms-announcement-close:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+/* ==========================================
+   DFMS_POPUP_STYLES_V1
+   DoorFall Marketing Studio — Popups
+   ========================================== */
+
+.dfms-popup-overlay[hidden] {
+    display: none !important;
+}
+
+.dfms-popup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 24px;
+    background: rgba(15, 20, 40, .72);
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.dfms-popup-overlay *,
+.dfms-popup-overlay *::before,
+.dfms-popup-overlay *::after {
+    box-sizing: border-box;
+}
+
+.dfms-popup-modal {
+    --dfms-popup-accent: #635bff;
+
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    max-height: calc(100dvh - 48px);
+    margin: auto;
+    padding: 48px 36px 40px;
+    overflow-y: auto;
+
+    border: 1px solid rgba(255, 255, 255, .85);
+    border-radius: 20px;
+    background: #ffffff;
+    color: #20263a;
+    box-shadow: 0 25px 75px rgba(0, 0, 0, .26);
+
+    font-family: inherit;
+    text-align: center;
+}
+
+.dfms-popup-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+    padding: 0;
+
+    border: 0;
+    border-radius: 9px;
+    background: #f2f3f8;
+    color: #536076;
+
+    font-family: inherit;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.dfms-popup-close:hover {
+    background: #e7e9f2;
+    color: #20263a;
+}
+
+.dfms-popup-close:focus-visible {
+    outline: 3px solid var(--dfms-popup-accent);
+    outline-offset: 3px;
+}
+
+.dfms-popup-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+
+.dfms-popup-title {
+    margin: 0;
+    padding: 0;
+    color: #20263a;
+    font-family: inherit;
+    font-size: 30px;
+    font-weight: 750;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.dfms-popup-description {
+    margin: 0;
+    padding: 0;
+    color: #667085;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.dfms-popup-button,
+.dfms-popup-button:visited {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 280px;
+    min-height: 46px;
+    margin-top: 8px;
+    padding: 12px 24px;
+
+    border: 0;
+    border-radius: 10px;
+    background: var(--dfms-popup-accent);
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        filter .15s ease,
+        transform .15s ease;
+}
+
+.dfms-popup-button:hover,
+.dfms-popup-button:focus {
+    color: #ffffff;
+    text-decoration: none;
+    filter: brightness(.9);
+    transform: translateY(-1px);
+}
+
+.dfms-popup-button:focus-visible {
+    outline: 3px solid #20263a;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    .dfms-popup-overlay {
+        padding: 16px;
+    }
+
+    .dfms-popup-modal {
+        max-height: calc(100dvh - 32px);
+        padding: 50px 22px 28px;
+        border-radius: 16px;
+    }
+
+    .dfms-popup-title {
+        font-size: 25px;
+    }
+
+    .dfms-popup-description {
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dfms-popup-button {
+        transition: none;
+    }
+
+    .dfms-popup-button:hover {
+        transform: none;
+    }
+}
+
+/* ==========================================
+   DFMS_POPUP_COLOR_MATCH_V1
+   Match the Campaign Builder live preview
+   ========================================== */
+
+.dfms-popup-modal {
+    background: var(--dfms-popup-accent);
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,.15);
+}
+
+.dfms-popup-title {
+    color: #ffffff;
+}
+
+.dfms-popup-description {
+    color: #ffffff;
+}
+
+.dfms-popup-button,
+.dfms-popup-button:visited {
+    background: #ffffff;
+    color: #302a82;
+}
+
+.dfms-popup-button:hover,
+.dfms-popup-button:focus {
+    background: #f0efff;
+    color: #302a82;
+}
+
+.dfms-popup-close {
+    background: rgba(255,255,255,.16);
+    color: #ffffff;
+}
+
+.dfms-popup-close:hover,
+.dfms-popup-close:focus {
+    background: rgba(255,255,255,.28);
+    color: #ffffff;
+}
+
+.dfms-popup-close:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
+
+
+/* ==========================================
+   DFMS_FRONTEND_DESIGN_V1
+   Universal campaign colors
+   ========================================== */
+
+/* Announcement Bar */
+
+.dfms-announcement-bar {
+    background: var(--dfms-design-background, #635bff);
+    color: var(--dfms-design-text, #ffffff);
+}
+
+.dfms-announcement-bar .dfms-announcement-title,
+.dfms-announcement-bar .dfms-announcement-description {
+    color: var(--dfms-design-text, #ffffff);
+}
+
+.dfms-announcement-bar .dfms-announcement-button,
+.dfms-announcement-bar .dfms-announcement-button:visited,
+.dfms-announcement-bar .dfms-announcement-button:hover,
+.dfms-announcement-bar .dfms-announcement-button:focus {
+    background: var(--dfms-design-button-background, #ffffff);
+    color: var(--dfms-design-button-text, #302a82);
+}
+
+/* Popup */
+
+.dfms-popup-modal {
+    background: var(--dfms-design-background, #635bff);
+    color: var(--dfms-design-text, #ffffff);
+}
+
+.dfms-popup-modal .dfms-popup-title,
+.dfms-popup-modal .dfms-popup-description {
+    color: var(--dfms-design-text, #ffffff);
+}
+
+.dfms-popup-modal .dfms-popup-button,
+.dfms-popup-modal .dfms-popup-button:visited,
+.dfms-popup-modal .dfms-popup-button:hover,
+.dfms-popup-modal .dfms-popup-button:focus {
+    background: var(--dfms-design-button-background, #ffffff);
+    color: var(--dfms-design-button-text, #302a82);
+}
+

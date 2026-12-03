@@ -1,0 +1,542 @@
+/*
+ * DoorFall Marketing Studio
+ * Campaign Live Preview
+ */
+
+.dfms-preview-workspace {
+    background: #f3f5fa;
+    border: 1px solid #e2e7f0;
+    border-radius: 14px;
+    padding: 30px;
+    margin: 12px 0;
+}
+
+.dfms-preview-canvas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+}
+
+.dfms-preview-campaign {
+    --dfms-preview-accent: #635bff;
+    width: 100%;
+    max-width: 520px;
+    background: var(--dfms-preview-accent);
+    border-radius: 14px;
+    padding: 30px;
+    color: #ffffff;
+    box-shadow: 0 12px 35px rgba(20, 30, 70, .14);
+    text-align: center;
+}
+
+.dfms-preview-title {
+    color: inherit;
+    font-size: 24px;
+    font-weight: 750;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.dfms-preview-description {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.dfms-preview-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 38px;
+    padding: 10px 20px;
+    background: #ffffff;
+    color: #302a82;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.dfms-preview-announcement_bar {
+    max-width: 100%;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.dfms-preview-countdown_timer {
+    max-width: 460px;
+}
+
+.dfms-preview-caption {
+    margin-top: 18px;
+    color: #68758a;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 782px) {
+    .dfms-preview-workspace {
+        padding: 14px;
+    }
+
+    .dfms-preview-campaign {
+        padding: 20px;
+    }
+}
+
+/* ==========================================
+   DoorFall Campaign Type Previews
+   ========================================== */
+
+/* Popup */
+
+.dfms-preview-popup {
+    max-width: 440px;
+    padding: 42px 34px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.dfms-preview-popup .dfms-preview-title {
+    font-size: 28px;
+}
+
+.dfms-preview-popup .dfms-preview-button {
+    min-width: 145px;
+}
+
+/* Announcement Bar */
+
+.dfms-preview-announcement_bar {
+    max-width: 100%;
+    width: 100%;
+    padding: 20px 24px;
+    border-radius: 8px;
+    text-align: left;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 24px;
+    align-items: center;
+}
+
+.dfms-preview-announcement_bar .dfms-preview-title {
+    grid-column: 1;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.dfms-preview-announcement_bar .dfms-preview-description {
+    grid-column: 1;
+    font-size: 13px;
+    margin: 0;
+}
+
+.dfms-preview-announcement_bar .dfms-preview-button {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    white-space: nowrap;
+}
+
+/* Countdown Timer */
+
+.dfms-preview-countdown_timer {
+    max-width: 480px;
+    padding: 36px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.dfms-preview-countdown_timer .dfms-preview-title {
+    font-size: 25px;
+}
+
+.dfms-preview-countdown_timer .dfms-preview-description {
+    margin-bottom: 14px;
+}
+
+.dfms-preview-countdown {
+    display: none;
+    justify-content: center;
+    gap: 8px;
+    margin: 18px 0 24px;
+}
+
+.dfms-preview-countdown_timer .dfms-preview-countdown {
+    display: flex;
+}
+
+.dfms-preview-countdown-unit {
+    min-width: 56px;
+    padding: 10px 7px;
+    background: rgba(255,255,255,.16);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 9px;
+}
+
+.dfms-preview-countdown-number {
+    display: block;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 750;
+    font-variant-numeric: tabular-nums;
+}
+
+.dfms-preview-countdown-label {
+    display: block;
+    color: rgba(255,255,255,.8);
+    font-size: 9px;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+/* Responsive layouts */
+
+@media (max-width: 600px) {
+    .dfms-preview-announcement_bar {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .dfms-preview-announcement_bar .dfms-preview-button {
+        margin-top: 4px;
+    }
+
+    .dfms-preview-popup,
+    .dfms-preview-countdown_timer {
+        padding: 24px 18px;
+    }
+
+    .dfms-preview-countdown-unit {
+        min-width: 45px;
+    }
+}
+
+/* ==========================================
+   DoorFall Campaign Builder Layout v1
+   ========================================== */
+
+/* Only modify DoorFall campaign editing screens. */
+
+body.post-type-dfms_campaign #post-body.columns-2 {
+    margin-right: 280px;
+}
+
+/* Keep WordPress publishing controls on the right. */
+
+body.post-type-dfms_campaign #postbox-container-1 {
+    width: 260px;
+}
+
+/* Arrange our two panels side by side. */
+
+body.post-type-dfms_campaign #normal-sortables {
+    display: grid;
+    grid-template-columns:
+        minmax(340px, 0.85fr)
+        minmax(420px, 1.15fr);
+    gap: 20px;
+    align-items: start;
+}
+
+/* Remove WordPress's normal metabox spacing. */
+
+body.post-type-dfms_campaign #normal-sortables
+    > #dfms_campaign_settings,
+body.post-type-dfms_campaign #normal-sortables
+    > #dfms_campaign_preview {
+    margin: 0;
+    min-width: 0;
+    border: 1px solid #e1e7f0;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 5px 24px rgba(30,40,80,.04);
+}
+
+/* Panel headers */
+
+body.post-type-dfms_campaign
+    #dfms_campaign_settings .postbox-header,
+body.post-type-dfms_campaign
+    #dfms_campaign_preview .postbox-header {
+    padding: 8px 12px;
+    background: #f8f9fd;
+    border-bottom: 1px solid #e7ebf3;
+}
+
+body.post-type-dfms_campaign
+    #dfms_campaign_settings .hndle,
+body.post-type-dfms_campaign
+    #dfms_campaign_preview .hndle {
+    font-size: 14px;
+    font-weight: 700;
+    color: #19243a;
+}
+
+/* Panel contents */
+
+body.post-type-dfms_campaign
+    #dfms_campaign_settings .inside,
+body.post-type-dfms_campaign
+    #dfms_campaign_preview .inside {
+    margin: 0;
+    padding: 22px;
+}
+
+/* Make form fields consistent. */
+
+body.post-type-dfms_campaign
+    .dfms-editor-settings input[type="text"],
+body.post-type-dfms_campaign
+    .dfms-editor-settings input[type="url"],
+body.post-type-dfms_campaign
+    .dfms-editor-settings textarea,
+body.post-type-dfms_campaign
+    .dfms-editor-settings select {
+    width: 100%;
+    border: 1px solid #dce3ef;
+    border-radius: 8px;
+    padding: 9px 12px;
+    min-height: 40px;
+    box-shadow: none;
+}
+
+body.post-type-dfms_campaign
+    .dfms-editor-settings input:focus,
+body.post-type-dfms_campaign
+    .dfms-editor-settings textarea:focus,
+body.post-type-dfms_campaign
+    .dfms-editor-settings select:focus {
+    border-color: #635bff;
+    box-shadow: 0 0 0 2px rgba(99,91,255,.12);
+    outline: none;
+}
+
+/* Keep the preview visible while editing longer forms. */
+
+@media (min-width: 1400px) {
+    body.post-type-dfms_campaign
+        #normal-sortables > #dfms_campaign_preview {
+        position: sticky;
+        top: 50px;
+    }
+}
+
+/* Responsive layout */
+
+@media (max-width: 1399px) {
+    body.post-type-dfms_campaign #normal-sortables {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 850px) {
+    body.post-type-dfms_campaign #post-body.columns-2 {
+        margin-right: 0;
+    }
+
+    body.post-type-dfms_campaign #normal-sortables {
+        display: block;
+    }
+
+    body.post-type-dfms_campaign
+        #normal-sortables > #dfms_campaign_settings {
+        margin-bottom: 20px;
+    }
+}
+
+/* DFMS Preview Flash Fix */
+
+/*
+ * Hide the fallback campaign design during initial loading.
+ * The preview becomes visible when its JavaScript initializes.
+ */
+
+#dfms-live-preview:not(.dfms-preview-ready)
+.dfms-preview-campaign {
+    visibility: hidden;
+}
+
+/*
+ * Prevent the workspace from jumping during initialization.
+ */
+
+#dfms-live-preview .dfms-preview-canvas {
+    min-height: 220px;
+}
+
+#dfms-live-preview.dfms-preview-ready
+.dfms-preview-campaign {
+    visibility: visible;
+}
+
+/* DFMS_EXPIRATION_PREVIEW_V1 */
+
+#dfms-live-preview [hidden] {
+    display: none !important;
+}
+
+.dfms-preview-expired-message {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    color: #ffffff;
+    padding: 18px 8px;
+    overflow-wrap: anywhere;
+}
+
+.dfms-preview-hidden-notice {
+    width: 100%;
+    padding: 24px;
+    background: #fff;
+    border: 1px dashed #b9c2d4;
+    border-radius: 12px;
+    color: #5d677a;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* DFMS_COUNTDOWN_BANNER_PREVIEW_V1 */
+
+#dfms-live-preview .dfms-preview-canvas {
+    container-type: inline-size;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    column-gap: 18px;
+    row-gap: 5px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 20px 24px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-title {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: end;
+    font-size: 18px;
+    line-height: 1.3;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-description {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-countdown {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 0;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-countdown-unit {
+    min-width: 42px;
+    padding: 10px 5px;
+    border-radius: 9px;
+    background: rgba(0,0,0,.15);
+    border: 1px solid rgba(255,255,255,.24);
+    text-align: center;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-countdown-number {
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-countdown-label {
+    font-size: 8px;
+    letter-spacing: 0;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-button {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    margin: 0;
+    white-space: normal;
+    text-align: center;
+    max-width: 140px;
+    overflow-wrap: anywhere;
+}
+
+#dfms-live-preview .dfms-preview-countdown_timer
+.dfms-preview-expired-message {
+    grid-column: 1 / -1;
+    padding: 8px 0;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Responsive to actual preview panel width. */
+
+@container (max-width: 560px) {
+
+    #dfms-live-preview .dfms-preview-countdown_timer {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        padding: 20px 12px;
+        text-align: center;
+    }
+
+    #dfms-live-preview .dfms-preview-countdown_timer
+    .dfms-preview-title,
+
+    #dfms-live-preview .dfms-preview-countdown_timer
+    .dfms-preview-description,
+
+    #dfms-live-preview .dfms-preview-countdown_timer
+    .dfms-preview-countdown,
+
+    #dfms-live-preview .dfms-preview-countdown_timer
+    .dfms-preview-button {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    #dfms-live-preview .dfms-preview-countdown_timer
+    .dfms-preview-countdown {
+        width: 100%;
+        max-width: 360px;
+        justify-self: center;
+        margin: 4px 0;
+    }
+
+    #dfms-live-preview .dfms-preview-countdown_timer
+    .dfms-preview-countdown-unit {
+        flex: 1;
+        min-width: 0;
+    }
+
+    #dfms-live-preview .dfms-preview-countdown_timer
+    .dfms-preview-button {
+        justify-self: center;
+    }
+}

@@ -1,0 +1,38 @@
+DOORFALL MARKETING STUDIO
+Version 1.0.2
+
+Copyright (C) 2026 TIVUNO.
+
+Product publishing brand: DoorFall
+Distribution and commercial license provider: BoxMarked.com
+
+https://doorfall.com
+https://boxmarked.com
+
+SOURCE LICENSE
+
+This program is free software; you can redistribute it
+and/or modify it under the terms of the GNU General Public
+License as published by the Free Software Foundation;
+either version 2 of the License, or (at your option) any
+later version.
+
+This program is distributed in the hope that it will be
+useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+PURPOSE. See the GNU General Public License for more details.
+
+A copy of the GNU General Public License is included in
+LICENSE.txt.
+
+BRANDING
+
+DoorFall and TIVUNO identify the product publisher and brand.
+BoxMarked identifies the software distributor and commercial
+license provider.
+
+WordPress and WooCommerce are trademarks of their
+respective owners.
+
+Third-party components remain subject to their applicable
+copyright notices and licenses.

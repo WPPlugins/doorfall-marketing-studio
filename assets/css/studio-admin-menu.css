@@ -1,0 +1,72 @@
+/*
+ * DFMS_BRANDED_ADMIN_MENU_V1
+ * DoorFall Marketing Studio WordPress admin branding.
+ */
+
+/* Main Marketing Studio menu */
+
+#adminmenu #toplevel_page_doorfall-marketing-studio > a {
+    background: #5146d9;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    .wp-menu-image::before {
+    color: #ffffff;
+}
+
+/* Hover and expanded states */
+
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    > a:hover,
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    > a:focus,
+#adminmenu #toplevel_page_doorfall-marketing-studio.wp-has-current-submenu
+    > a {
+    background: #4338ca;
+    color: #ffffff;
+}
+
+/* Marketing Studio submenu */
+
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    .wp-submenu {
+    background: #252b38;
+}
+
+/* Submenu links */
+
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    .wp-submenu a {
+    color: #dce2f1;
+    padding-top: 9px;
+    padding-bottom: 9px;
+}
+
+/* Hover */
+
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    .wp-submenu a:hover,
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    .wp-submenu a:focus {
+    color: #ffffff;
+    background: #39365e;
+}
+
+/* Current page */
+
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    .wp-submenu li.current > a {
+    color: #ffffff;
+    background: #39365e;
+    font-weight: 700;
+}
+
+/* Keyboard accessibility */
+
+#adminmenu #toplevel_page_doorfall-marketing-studio
+    a:focus-visible {
+    outline: 2px solid #c4b5fd;
+    outline-offset: -2px;
+}

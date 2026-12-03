@@ -1,0 +1,202 @@
+/**
+ * DoorFall Marketing Studio
+ * Public Countdown Timer
+ * Publisher: DoorFall
+ */
+
+.dfms-countdown-banner {
+    position: relative;
+    width: 100%;
+    padding: 20px 24px;
+    background: var(--dfms-cd-background, #635bff);
+    color: var(--dfms-cd-text, #ffffff);
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.dfms-countdown-banner *,
+.dfms-countdown-banner *::before,
+.dfms-countdown-banner *::after {
+    box-sizing: border-box;
+}
+
+.dfms-countdown-banner[hidden],
+.dfms-countdown-banner [hidden] {
+    display: none !important;
+}
+
+.dfms-countdown-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.dfms-countdown-copy {
+    flex: 1 1 260px;
+    max-width: 480px;
+}
+
+.dfms-countdown-copy h2 {
+    margin: 0 0 6px;
+    color: inherit;
+    font-size: 23px;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.dfms-countdown-copy p {
+    margin: 0;
+    color: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.dfms-countdown-clock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dfms-countdown-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 72px;
+    min-height: 76px;
+    padding: 10px 12px;
+    border: 1px solid rgba(255,255,255,.24);
+    border-radius: 12px;
+    background: rgba(0,0,0,.15);
+    text-align: center;
+}
+
+.dfms-countdown-unit strong {
+    display: block;
+    color: inherit;
+    font-size: 28px;
+    font-weight: 750;
+    line-height: 1.15;
+    font-variant-numeric: tabular-nums;
+}
+
+.dfms-countdown-unit span {
+    display: block;
+    margin-top: 5px;
+    color: inherit;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.dfms-countdown-banner a.dfms-countdown-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 24px;
+    min-height: 46px;
+    background: var(--dfms-cd-button-background, #ffffff);
+    color: var(--dfms-cd-button-text, #302a82);
+    border: 0;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+    text-align: center;
+    transition: opacity .2s ease;
+}
+
+.dfms-countdown-banner a.dfms-countdown-button:hover {
+    opacity: .88;
+    text-decoration: none;
+}
+
+.dfms-countdown-button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+.dfms-countdown-expired {
+    padding: 8px 12px;
+    color: inherit;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+    .dfms-countdown-content {
+        gap: 18px;
+    }
+
+    .dfms-countdown-copy {
+        flex: 1 1 100%;
+        max-width: none;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .dfms-countdown-banner {
+        padding: 18px 12px;
+    }
+
+    .dfms-countdown-content {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .dfms-countdown-copy {
+        flex: none;
+        width: 100%;
+    }
+
+    .dfms-countdown-copy h2 {
+        font-size: 20px;
+    }
+
+    .dfms-countdown-copy p {
+        font-size: 13px;
+    }
+
+    .dfms-countdown-clock {
+        gap: 6px;
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .dfms-countdown-unit {
+        flex: 1;
+        min-width: 0;
+        min-height: 64px;
+        padding: 8px 4px;
+    }
+
+    .dfms-countdown-unit strong {
+        font-size: 24px;
+    }
+
+    .dfms-countdown-unit span {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    .dfms-countdown-banner a.dfms-countdown-button {
+        max-width: 100%;
+        padding: 12px 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dfms-countdown-button {
+        transition: none;
+    }
+}

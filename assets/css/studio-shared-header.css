@@ -1,0 +1,268 @@
+/*
+ * DoorFall Marketing Studio
+ * Shared application header
+ * DFMS_SHARED_HEADER_V1
+ */
+
+/* Identical branded header for Dashboard and Builder */
+
+.dfms-dashboard .dfms-studio-hero,
+.dfms-builder .dfms-studio-hero {
+    background: linear-gradient(
+        120deg,
+        #24235a 0%,
+        #5148dc 100%
+    );
+    color: #ffffff;
+    border: 0;
+    border-radius: 18px;
+    padding: 36px;
+    box-sizing: border-box;
+}
+
+/* Unified heading typography */
+
+.dfms-dashboard .dfms-studio-hero h1,
+.dfms-builder .dfms-studio-hero h1 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 750;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+/* Campaign Builder subtitle/navigation */
+
+.dfms-builder .dfms-studio-hero
+.dfms-builder-navigation a {
+    color: #e3e1ff;
+}
+
+.dfms-builder .dfms-studio-hero
+.dfms-builder-navigation a:hover,
+.dfms-builder .dfms-studio-hero
+.dfms-builder-navigation a:focus-visible {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Keep editing controls readable */
+
+.dfms-builder .dfms-studio-hero
+.dfms-builder-actions {
+    background: #ffffff;
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 12px;
+    padding: 10px 12px;
+}
+
+/* Preserve status and validation readability */
+
+.dfms-builder .dfms-studio-hero
+.dfms-builder-status {
+    color: #586579;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1199px) {
+    .dfms-builder .dfms-studio-hero {
+        align-items: flex-start;
+    }
+
+    .dfms-builder .dfms-studio-hero
+    .dfms-builder-actions {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 782px) {
+    .dfms-dashboard .dfms-studio-hero,
+    .dfms-builder .dfms-studio-hero {
+        padding: 24px;
+    }
+
+    .dfms-dashboard .dfms-studio-hero h1,
+    .dfms-builder .dfms-studio-hero h1 {
+        font-size: 25px;
+    }
+
+    .dfms-builder .dfms-studio-hero
+    .dfms-builder-actions {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* DFMS_HEADER_UPGRADE_V1 */
+
+.dfms-dashboard .dfms-studio-hero {
+    position: relative;
+}
+
+.dfms-dashboard .dfms-header-edition {
+    position: absolute;
+    top: 28px;
+    right: 28px;
+    z-index: 2;
+}
+
+.dfms-header-upgrade,
+.dfms-header-pro {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.dfms-header-upgrade {
+    background: #ffffff;
+    color: #4338ca;
+    border: 1px solid rgba(255,255,255,.7);
+    box-shadow: 0 4px 14px rgba(0,0,0,.12);
+    transition: background .2s, color .2s;
+}
+
+.dfms-header-upgrade:hover,
+.dfms-header-upgrade:focus-visible {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.dfms-header-pro {
+    background: #16a34a;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,.25);
+}
+
+@media (max-width: 1200px) {
+    .dfms-dashboard .dfms-header-edition {
+        position: static;
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 20px;
+    }
+}
+
+
+/* DFMS_SHARED_EDITION_V1 */
+
+.dfms-edition-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+}
+
+.dfms-edition-heading h1 {
+    flex: 1 1 auto;
+}
+
+.dfms-edition-heading .dfms-header-edition {
+    position: static;
+    display: inline-flex;
+    flex: 0 0 auto;
+    margin: 0;
+}
+
+.dfms-edition-heading .dfms-header-upgrade,
+.dfms-edition-heading .dfms-header-pro {
+    white-space: nowrap;
+}
+
+@media (max-width: 782px) {
+    .dfms-edition-heading {
+        align-items: flex-start;
+    }
+}
+
+
+/* DFMS_HEADER_NOTICE_CONTRAST_V1 */
+
+.dfms-studio-hero .notice,
+.dfms-help-hero .notice,
+.dfms-builder-header .notice,
+.dfms-pro-license-hero .notice,
+.dfms-edition-heading .notice {
+    color: #1d2327 !important;
+}
+
+.dfms-studio-hero .notice p,
+.dfms-help-hero .notice p,
+.dfms-builder-header .notice p,
+.dfms-pro-license-hero .notice p,
+.dfms-edition-heading .notice p {
+    color: inherit !important;
+    opacity: 1;
+}
+
+
+
+/* Live Demo header action */
+
+.dfms-header-edition {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.dfms-header-demo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border: 1px solid #a5b4fc;
+    border-radius: 8px;
+    background: #eef2ff;
+    color: #4338ca;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    box-sizing: border-box;
+    transition: background .2s, color .2s, border-color .2s;
+}
+
+.dfms-header-demo:hover,
+.dfms-header-demo:focus-visible {
+    background: #e0e7ff;
+    color: #312e81;
+    border-color: #818cf8;
+}
+
+.dfms-header-demo:focus-visible {
+    outline: 2px solid #818cf8;
+    outline-offset: 3px;
+}
+
+.dfms-header-demo .dashicons {
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+    line-height: 16px;
+}
+
+@media (max-width: 782px) {
+    .dfms-header-edition {
+        flex-wrap: wrap;
+        gap: 8px;
+        max-width: 100%;
+    }
+
+    .dfms-header-demo,
+    .dfms-header-upgrade {
+        padding: 10px 14px;
+    }
+}
